@@ -1,0 +1,14 @@
+E:\Project\Calculatorapp\bin\Debug\net9.0\Calculatorapp.exe
+E:\Project\Calculatorapp\bin\Debug\net9.0\Calculatorapp.deps.json
+E:\Project\Calculatorapp\bin\Debug\net9.0\Calculatorapp.runtimeconfig.json
+E:\Project\Calculatorapp\bin\Debug\net9.0\Calculatorapp.dll
+E:\Project\Calculatorapp\bin\Debug\net9.0\Calculatorapp.pdb
+E:\Project\Calculatorapp\obj\Debug\net9.0\Calculatorapp.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project\Calculatorapp\obj\Debug\net9.0\Calculatorapp.AssemblyInfoInputs.cache
+E:\Project\Calculatorapp\obj\Debug\net9.0\Calculatorapp.AssemblyInfo.cs
+E:\Project\Calculatorapp\obj\Debug\net9.0\Calculatorapp.csproj.CoreCompileInputs.cache
+E:\Project\Calculatorapp\obj\Debug\net9.0\Calculatorapp.dll
+E:\Project\Calculatorapp\obj\Debug\net9.0\refint\Calculatorapp.dll
+E:\Project\Calculatorapp\obj\Debug\net9.0\Calculatorapp.pdb
+E:\Project\Calculatorapp\obj\Debug\net9.0\Calculatorapp.genruntimeconfig.cache
+E:\Project\Calculatorapp\obj\Debug\net9.0\ref\Calculatorapp.dll
